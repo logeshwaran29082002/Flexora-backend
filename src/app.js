@@ -5,18 +5,14 @@ const cors = require('cors')
 require("dotenv").config();
 
 
-
 app.use(cors({
   origin: [
     "http://localhost:5173",
-    "https://flexora-frontend.netlify.app"
+    "https://your-netlify-site.netlify.app"
   ],
   methods: ["GET", "POST", "PUT", "DELETE"],
-  allowedHeaders: ["Content-Type", "Authorization"],
   credentials: true
 }));
-
-app.options("*", cors());
 
 
 app.use(express.json());
